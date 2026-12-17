@@ -171,7 +171,8 @@ One version for every package. Source: [wuchendi/lowcode-engine](https://github.
 
 - [**@cdlab996/lowcode-engine**](https://www.npmjs.com/package/@cdlab996/lowcode-engine) — 🏗️ The designer engine and its public API
 - [**@cdlab996/lowcode-protocol**](https://www.npmjs.com/package/@cdlab996/lowcode-protocol) — 🏗️ Schema helpers and the data source core, zero dependencies
-- [**@cdlab996/lowcode-react-renderer**](https://www.npmjs.com/package/@cdlab996/lowcode-react-renderer) — 🏗️ Renderer and designer simulator for React 19
+- [**@cdlab996/lowcode-renderer-core**](https://www.npmjs.com/package/@cdlab996/lowcode-renderer-core) — 🏗️ Framework-free runtime shared by the React and Vue renderers
+- [**@cdlab996/lowcode-react**](https://www.npmjs.com/package/@cdlab996/lowcode-react) — 🏗️ Renderer and designer simulator for React 19
 - [**@cdlab996/lowcode-vue3**](https://www.npmjs.com/package/@cdlab996/lowcode-vue3) — 🏗️ Renderer and designer simulator for Vue 3
 - [**@cdlab996/lowcode-vue2**](https://www.npmjs.com/package/@cdlab996/lowcode-vue2) — 🏗️ Renderer and designer simulator for Vue 2.7
 - [**@cdlab996/lowcode-vue-core**](https://www.npmjs.com/package/@cdlab996/lowcode-vue-core) — 🏗️ Vue-version independent core shared by both Vue renderers
@@ -184,6 +185,10 @@ One version for every package. Source: [wuchendi/lowcode-engine](https://github.
 
 <details>
 <summary>📦 Legacy packages — earlier Lowcode Engine & Toolkit work, kept for reference</summary>
+
+### 🧱 Lowcode Engine 3.x (renamed in 4.0)
+
+- [**@cdlab996/lowcode-react-renderer**](https://www.npmjs.com/package/@cdlab996/lowcode-react-renderer) — 🏗️ Renderer for React 19, now `lowcode-react`
 
 ### 🧱 Lowcode Engine Vue (2.0, superseded by Lowcode Engine)
 
